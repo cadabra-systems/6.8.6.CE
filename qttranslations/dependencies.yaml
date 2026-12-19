@@ -1,0 +1,4 @@
+dependencies:
+  ../tqtc-qttools:
+    ref: c48ff0726dd20d656bc8c37721a76afac8118d7a
+    required: true

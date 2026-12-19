@@ -1,0 +1,13 @@
+dependencies:
+  ../tqtc-qtbase:
+    ref: c93d8ea2a83b079d40d58060cb2d85c455ffb217
+    required: true
+  ../tqtc-qtdeclarative:
+    ref: d3093824724ec7d817e78729d36d4e0d5184fc44
+    required: false
+  ../tqtc-qtquick3d:
+    ref: 587af0316e34716459cee0c62f1237e23a7067fb
+    required: false
+  ../tqtc-qtshadertools:
+    ref: 4fc2347544bfcdca35c0a11412c867f6051f986d
+    required: true
